@@ -62,5 +62,8 @@ If you get an error: Unable to find vcvarsall.bat do the following:
 
 `pip install scipy`
 
+14. Update NVIDIA drivers
 
+15. Test if it work! With: (REQUIRES WEBCAM TO WORK)
 
+`python run_webcam.py --model=mobilenet_thin --camera=0`
