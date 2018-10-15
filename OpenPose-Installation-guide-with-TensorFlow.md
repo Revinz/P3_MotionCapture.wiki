@@ -25,13 +25,14 @@ Errors: twisted 18.7.0 requires PyHamcrest>=1.9.0 which is not installed.
 
 `cd tf_pose/pafprocess`
 
-`swig -python -c++ pafprocess.i && python3 setup.py build_ext --inplace`
+then Download 
 
+`swig -python -c++ pafprocess.i && python setup.py build_ext --inplace`
 
+If you get an error: Unable to find vcvarsall.bat do the following:
+7.1 Install Visual Studio 2017 and install the Python Environment Workload select ONLY Native Development Tools
+7.1 Install Visual Studio Build Tools 2015: Direct link here: http://go.microsoft.com/fwlink/?LinkId=691126
 
-
-
-
-6. Install other dependicies
+8. 
 
 
