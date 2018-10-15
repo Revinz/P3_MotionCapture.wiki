@@ -53,5 +53,14 @@ If you get an error: Unable to find vcvarsall.bat do the following:
 
 `conda install -c anaconda cudnn`
 
+12. Install Slidingwindow
+
+`pip install slidingwindow`
+
+
+13. Install scipy
+
+`pip install scipy`
+
 
 
