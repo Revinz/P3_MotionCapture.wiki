@@ -11,6 +11,8 @@
 4.2 Use 'cd DIRECTORY' to go into the tf-pose
 4.3 use 'conda create -n tf15 python=3.6 pip'
 
+Before continuing, make sure you are using python 3.6.6 by running `python --version` otherwise try restarting Anaconda, and type `activate tf15`
+
 5. Install requirements by running the following command:
 
 `pip install -r requirements.txt`
@@ -30,9 +32,19 @@ then Download
 `swig -python -c++ pafprocess.i && python setup.py build_ext --inplace`
 
 If you get an error: Unable to find vcvarsall.bat do the following:
-7.1 Install Visual Studio 2017 and install the Python Environment Workload select ONLY Native Development Tools
-7.1 Install Visual Studio Build Tools 2015: Direct link here: http://go.microsoft.com/fwlink/?LinkId=691126
+7.1 Install Visual Studio 2017 and install the Python Environment Workload and ONLY select Native Development Tools
+7.1.1 Alternative, see this post : https://blogs.msdn.microsoft.com/pythonengineering/2016/04/11/unable-to-find-vcvarsall-bat/
 
-8. 
+8. Install OpenCV in Anaconda Prompt with:
+
+`conda install -c anaconda opencv`
+
+9. Install Tensorflow-gpu in Anaconda Prompt with this command:
+
+`pip install tensorflow-gpu==1.8.0rc0`
+
+(You might need to reopen the Anaconda prompt. To get back to where you were, enter `activate tf15`)
+
+10. 
 
 
