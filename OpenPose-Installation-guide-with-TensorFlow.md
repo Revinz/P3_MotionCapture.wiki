@@ -12,15 +12,20 @@
 4.3 use 'conda create -n tf15 python=3.6 pip'
 
 5. Install requirements by running the following command:
-'pip install -r requirements.txt'
+
+`pip install -r requirements.txt`
+
 Errors: twisted 18.7.0 requires PyHamcrest>=1.9.0 which is not installed. 
 
 6. Download Swig with the following command:
-'conda install -c anaconda swig'
+
+`conda install -c anaconda swig`
 
 7. Do the following commands
-' cd tf_pose/pafprocess'
-' swig -python -c++ pafprocess.i && python3 setup.py build_ext --inplace'
+
+`cd tf_pose/pafprocess`
+
+`swig -python -c++ pafprocess.i && python3 setup.py build_ext --inplace`
 
 
 
