@@ -45,6 +45,13 @@ If you get an error: Unable to find vcvarsall.bat do the following:
 
 (You might need to reopen the Anaconda prompt. To get back to where you were, enter `activate tf15`)
 
-10. 
+10. Install Cuda with:
+
+`conda install -c anaconda cudatoolkit==9.0`
+
+11. Install CuDNN with:
+
+`conda install -c anaconda cudnn`
+
 
 
