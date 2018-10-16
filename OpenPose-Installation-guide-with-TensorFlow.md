@@ -1,5 +1,6 @@
 
 1. Install Anaconda https://repo.anaconda.com/archive/Anaconda3-5.3.0-Windows-x86_64.exe and Git https://git-scm.com/download/win
+
 1.1 Make sure to UN-check both options when being asked for setting path and default environment
 
 2. Open Command prompt and clone github repository with this command with the following command: 
