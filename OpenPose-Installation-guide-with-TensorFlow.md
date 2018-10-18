@@ -8,8 +8,11 @@
 `git clone https://www.github.com/ildoonet/tf-openpose`
 
 4. Create a virtual environment in Anaconda in the same folder by doing the following
+
 4.1 Open Anaconda Command Prompt
+
 4.2 Use 'cd DIRECTORY' to go into the tf-pose
+
 4.3 use 'conda create -n tf15 python=3.6 pip'
 
 Before continuing, make sure you are using python 3.6.6 by running `python --version` otherwise try restarting Anaconda, and type `activate tf15`
