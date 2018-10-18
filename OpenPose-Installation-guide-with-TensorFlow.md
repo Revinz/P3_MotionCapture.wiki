@@ -36,7 +36,9 @@ then Download
 `swig -python -c++ pafprocess.i && python setup.py build_ext --inplace`
 
 If you get an error: Unable to find vcvarsall.bat do the following:
+
 7.1 Install Visual Studio 2017 and install the Python Environment Workload and ONLY select Native Development Tools
+
 7.1.1 Alternative, see this post : https://blogs.msdn.microsoft.com/pythonengineering/2016/04/11/unable-to-find-vcvarsall-bat/
 
 8. Install OpenCV in Anaconda Prompt with:
