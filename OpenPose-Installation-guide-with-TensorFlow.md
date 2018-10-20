@@ -11,7 +11,7 @@
 
 4.1 Open Anaconda Command Prompt
 
-4.2 Use 'cd DIRECTORY' to go into the tf-pose
+4.2 Use 'cd DIRECTORY' to go into the tf-openpose
 
 4.3 use 'conda create -n tf15 python=3.6 pip'
 
